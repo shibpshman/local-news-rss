@@ -66,4 +66,8 @@ State files, generated XML and archive output are git-ignored.
 
 ## License
 
-MIT. Not affiliated with any news outlet or with town.news.
+Copyright (C) 2026 Stephen Hibpshman. This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by the Free Software Foundation, either
+version 3 of the License, or (at your option) any later version (GPL-3.0-or-later). See `LICENSE`.
+
+Not affiliated with any news outlet or with town.news.
