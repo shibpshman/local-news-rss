@@ -1,0 +1,5 @@
+*_state.json
+*.xml
+archive/
+__pycache__/
+.venv/
